@@ -11,7 +11,7 @@
 ## Updating PROM
 1. Uninstall PROM. This won't remove setting files in ~/[user]/Documents/PCSX2.
 2. Download the latest version of PROM [here](https://github.com/firelad97/PROM-PCSX2-Running-on-Mac/releases).
-3. Repeat "Installing PROM & PCSX2" section from step 3. This won't overwrite setting files.
+3. Repeat "Installing PROM & PCSX2" section from step 3, assuming you still have the PCSX2 installer. This won't overwrite setting files.
 
 ## Updating PCSX2
 1. Right-click PROM and click Show Package Contents. Open Wineskin.
