@@ -2,7 +2,7 @@
 1. Download the latest version of PROM [here](https://github.com/firelad97/PROM-PCSX2-Running-on-Mac/releases).
 2. Download the installer for current stable version of PCSX2 [here](https://pcsx2.net/download/releases/windows.html).
 3. Open PROM (it opens Wineskin) and select Install Software. Do not mess with other settings or you may get undesired results.
-4. Select the installer and follow on-screen instructions. (You may want to untick the checkbox for creating a shortcut on desktop.)
+4. Select the installer and follow on-screen instructions. Ensure you select Standard Installation. (You may want to untick the checkbox for creating a shortcut on desktop.)
 5. Untick Run PCSX2. Close the window.
 6. Wineskin will ask you where to locate the executable file. Select C:/Program Files (x86)/PCSX2/pcsx2.exe.
 7. Quit Wineskin, and open PROM again. PCSX2 will open.
@@ -16,3 +16,6 @@
 ## Updating PCSX2
 1. Right-click PROM and click Show Package Contents. Open Wineskin.
 2. Repeat "Installing PROM & PCSX2" section from step 3. This won't overwrite setting files.
+
+## Installing PCSX2 Portable version
+1. Follow "Installing PROM & PCSX2" section, but for step 4, you select Portable Installation.
