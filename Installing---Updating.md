@@ -17,5 +17,6 @@
 1. Right-click PROM and click Show Package Contents. Open Wineskin.
 2. Repeat "Installing PROM & PCSX2" section from step 3. This won't overwrite setting files.
 
-## Installing PCSX2 Portable version
+## Installing PCSX2 portable version
 1. Follow "Installing PROM & PCSX2" section, but for step 4, you select Portable Installation.
+2. With the portable version, technically you can put PROM and ISO files on a USB stick or flash drive. You will need to access all PCSX2 files from within PROM. Do not install PCSX2 outside of PROM, this includes installing PCSX2 to Documents folder. Select Program Files (x86) for that only.
